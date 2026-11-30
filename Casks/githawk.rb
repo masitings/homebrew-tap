@@ -1,9 +1,9 @@
 cask "githawk" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.0"
-  sha256 arm:   "0fcbaaf61de93d1cf8a565466397fa6808eb594bae086424b8066145a4ac7780",
-         intel: "009aaf7fea4e3d638472692788a08fe796a13b1a63e259bb5a4033bd8f4a95a8"
+  version "0.3.0"
+  sha256 arm:   "949af6354bed568bd079ef0bcd699a5153fd5724805677a7648ba9def4fe271d",
+         intel: "2a0b415c663be22241d59cea37640bf2bdcad93f8ce7f4a6104985516fca6638"
 
   url "https://github.com/masitings/githawk/releases/download/v#{version}/GitHawk_#{version}_#{arch}.dmg"
   name "GitHawk"
